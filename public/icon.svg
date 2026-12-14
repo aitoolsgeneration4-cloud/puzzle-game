@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="188" fill="#FFFFFF" fill-opacity="0.12" />
+  <!-- Isometric 3D Puzzle Cube -->
+  <g transform="translate(256,262)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="128" rx="118" ry="30" fill="#1E1B4B" fill-opacity="0.32" />
+    <!-- Top Face -->
+    <polygon points="0,-138 122,-68 0,2 -122,-68" fill="url(#topFace)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" />
+    <!-- Left Face -->
+    <polygon points="-122,-68 0,2 0,136 -122,66" fill="url(#leftFace)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" />
+    <!-- Right Face -->
+    <polygon points="122,-68 0,2 0,136 122,66" fill="url(#rightFace)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" />
+    <!-- Puzzle Knob on Top -->
+    <circle cx="0" cy="-68" r="24" fill="#FEF08A" stroke="#FFFFFF" stroke-width="6" />
+    <!-- Star Emblem on Right -->
+    <polygon points="62,4 70,22 89,24 75,37 79,56 62,46 45,56 49,37 35,24 54,22" fill="#FFFFFF" fill-opacity="0.92" />
+    <!-- Circle Emblem on Left -->
+    <circle cx="-60" cy="34" r="22" fill="#FFFFFF" fill-opacity="0.92" />
+  </g>
+</svg>

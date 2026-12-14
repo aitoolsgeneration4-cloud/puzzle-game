@@ -1,0 +1,6 @@
+{
+  "name": "Puzzle Adventure 3D",
+  "description": "A vibrant 3D cartoon puzzle adventure with 60 handcrafted levels across 6 puzzle categories, offline PWA support, and procedural 3D graphics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
