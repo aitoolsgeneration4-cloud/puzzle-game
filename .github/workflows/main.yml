@@ -1,7 +1,0 @@
-Write a complete GitHub Actions workflow YAML file (.github/workflows/main.yml) for a Vite web project using Bun (with bun.lock).
-Requirements:
-1. Trigger on pushes to `main` and manual workflow_dispatch.
-2. Check out the code and set up Bun.
-3. Install dependencies with `bun install --frozen-lockfile` and run `bun run build`.
-4. Set GitHub Pages permissions (contents: read, pages: write, id-token: write) and deploy `./dist` using GitHub Pages actions.
-5. Output valid, clean YAML ready to paste into the file editor.
